@@ -1,4 +1,4 @@
-# igem-drylab-2027-<拼音名>-task1
+# igem-drylab-2027-wjl-task1
 
 对牛胰蛋白酶（PDB **3PTB**）的苯甲脒（**BEN**）配体做重新对接（re-docking），检验 AutoDock Vina
 能否复现晶体结构中的实验结合构象，并用 PyMOL 输出三张发表级插图。
@@ -187,7 +187,7 @@ Vina 输出的第一个构象。但它没有生效——`state` 不是合法的�
 ## 仓库结构
 
 ```
-igem-drylab-2027-<拼音名>-task1/
+igem-drylab-2027-wjl-task1/
 ├── README.md                本文件：复现步骤 + 三问回答
 ├── AI_USAGE.md              AI 使用详情
 ├── environment.yml          conda 环境
