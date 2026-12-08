@@ -84,7 +84,9 @@ energy_range = 4
 seed = {args.seed}
 
 out = poses/out.pdbqt
-log = poses/vina.log
+# NOTE: do NOT add "log = ..." here. Vina 1.2.7 does not recognise a "log" key
+# in the config file -- it prints the help text and exits without docking.
+# Write the log from the shell instead:  vina --config config.txt > poses/vina.log 2>&1
 """
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w", newline="\n") as fh:
