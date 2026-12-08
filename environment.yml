@@ -1,0 +1,13 @@
+name: igem-drylab-2027
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pymol-open-source=3.1.0
+  - openbabel=3.2.1
+  # AutoDock Vina has no conda-forge win-64 build (linux/mac only).
+  # On Windows download vina_1.2.7_win.exe from
+  #   https://github.com/forlilab/AutoDock-Vina/releases
+  # and copy it into %CONDA_PREFIX%\Scripts\vina.exe
+  # On linux/mac it can be installed normally:
+  #   - autodock-vina=1.2.7

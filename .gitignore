@@ -1,0 +1,17 @@
+# PyMOL session files
+*.pse
+*.pse~1
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# obabel logs are regenerable, keep them out of the history
+docking/obabel_*.log

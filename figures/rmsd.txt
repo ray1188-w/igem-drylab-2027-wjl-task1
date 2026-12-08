@@ -1,0 +1,4 @@
+RMSD (heavy atoms, no superposition, name-paired) = 1.13 A
+RMSD after swapping the two equivalent amidinium N = 0.36 A
+heavy atoms: crystal=9, predicted=9
+verdict against the 2 A convention: SUCCESS

@@ -1,0 +1,21 @@
+{
+  "ligand": "docking/ligand.pdb",
+  "atoms": 9,
+  "centre": [
+    -1.856,
+    14.366,
+    16.748
+  ],
+  "span": [
+    1.88,
+    3.95,
+    4.51
+  ],
+  "box": [
+    22.0,
+    22.0,
+    22.0
+  ],
+  "exhaustiveness": 32,
+  "seed": 42
+}
